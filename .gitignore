@@ -1,0 +1,5 @@
+.DS_Store
+*.log
+*.dmp
+*.bak
+config.plist.bak*
